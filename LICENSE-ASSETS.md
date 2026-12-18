@@ -6,4 +6,4 @@
 
 原始素材画师为 `@失效药片`，资源整理者为 `camera-2018`。
 
-来源：https://github.com/camera-2018/astrbot-seio-stickers
+来源：https://github.com/AstrBotDevs/astrbot-seio-stickers
